@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "slug": "introducao-nextjs-15",
+    "titulo": "Introdução ao Next.js 15",
+    "autor": "Eduardo",
+    "data": "2026-01-10",
+    "descricao": "Aprenda os fundamentos do Next.js 15 com App Router.",
+    "conteudo": "Next.js 15 traz melhorias significativas..."
+  },
+  {
+    "id": 2,
+    "slug": "seo-app-router",
+    "titulo": "SEO Avançado com App Router",
+    "autor": "Eduardo",
+    "data": "2026-01-15",
+    "descricao": "Como aplicar SEO dinâmico usando generateMetadata.",
+    "conteudo": "O App Router permite criar metadados dinâmicos..."
+  }
+]
